@@ -1,0 +1,38 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+h1{
+text-align: center;
+font-family:monospace ;
+letter-spacing: 1px
+}
+
+
+img{
+  display: block;       /* Permite usar margin auto */
+  margin: 20px auto;    /* Centraliza horizontalmente */
+  width: 60%;           /* Ajusta o tamanho da imagem */
+  max-width: 500px;     /* Limite de largura */
+  height: auto;         /* Mantém a proporção */
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3); /* sombra */
+  border-radius: 10px; /* opcional: cantos arredondados */
+}
+body{
+     background: linear-gradient(to bottom, #dbe4ec, #bda5c4);
+}
+
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #d2b8da;
+  color: rgb(136, 19, 126);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: monospace;
+}
